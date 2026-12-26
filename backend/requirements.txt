@@ -1,0 +1,15 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0,<2.1
+psycopg2-binary>=2.9
+pydantic[email]>=2.7
+PyJWT>=2.8
+bcrypt>=4.1
+python-dotenv>=1.0
+tzdata
+python-multipart>=0.0.9
+firebase-admin>=6.5
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+joblib>=1.3
